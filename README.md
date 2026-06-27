@@ -10,6 +10,7 @@ This repository demonstrates the use of a multistage Dockerfile to build and pac
 - [Usage](#usage)
 - [Dockerfile Explanation](#dockerfile-explanation)
 - [Contributing](#contributing)
+- [Important Point](#important-point)
 - [License](#license)
 
 ## Introduction
@@ -62,6 +63,9 @@ The multistage Dockerfile consists of two build stages, each optimized for a spe
 
 Contributions are welcome! If you find any issues or want to improve this project, please open an issue or submit a pull request.
 
+## Important Point
+When Deploying this Project on EC2-intance or Azure VM make sure you open the port in Secuirty-Group(SG) inbound rule
+ 
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
